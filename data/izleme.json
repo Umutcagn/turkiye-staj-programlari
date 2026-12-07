@@ -88,17 +88,17 @@
  "70558c81-1ee4-4c7c-941c-dd3e98e22081": {
   "bulgu": {
    "ornek": [
-    "2026-2027 CSÜS Kongre KÇG Takımı Başvuru Formu",
-    "2026-2027 SCORA Eğitim KÇG Takım Başvuru Formu",
-    "2026-2027 SCORA PROJE VE SAVUNUCULUK KÇG TAKIM ÜYELİĞİ BAŞVURU FORMU"
+    "2026-2027 SCOPH Turuncu Halk Sağlığı Dergisi Editör ve Yayın Ekibi",
+    "2026-2027 SCOPH Mandalina Gazetesi Editör ve Yayın Ekibi",
+    "[2027-2030] Stratejik Plan Çalışma Grubu Başvuru Formu"
    ],
    "seviye": "guclu",
-   "tarih": "2026-12-06"
+   "tarih": "2026-12-07"
   },
-  "imza": "263ad365191a8cb8",
+  "imza": "55328882a6886569",
   "kisa": false,
   "yil": 2027,
-  "yil_sayisi": 17
+  "yil_sayisi": 13
  },
  "7a53492d-36e4-4247-8a08-7decfec1e3a3": {
   "imza": "da39a3ee5e6b4b0d",
@@ -157,10 +157,17 @@
   "yil_sayisi": 0
  },
  "b7a75e2b-8002-4b49-a828-e0a402fe1004": {
-  "imza": "ab65c3983abe761a",
+  "bulgu": {
+   "ornek": [
+    "2027 Mavi Vatan"
+   ],
+   "seviye": "guclu",
+   "tarih": "2026-12-07"
+  },
+  "imza": "627540f271f2e4c4",
   "kisa": false,
   "yil": 2027,
-  "yil_sayisi": 0
+  "yil_sayisi": 1
  },
  "d27b5b5a-d6f0-4d8a-aed8-c8cc017fa9a5": {
   "bulgu": {
