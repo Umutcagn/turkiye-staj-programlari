@@ -88,17 +88,17 @@
  "70558c81-1ee4-4c7c-941c-dd3e98e22081": {
   "bulgu": {
    "ornek": [
-    "2026-2027 GAP Takımı Takım Üyeliği Başvuru Formu",
     "[UZATMA] 2026-2027 SCORE PR KÇG Takım Üyeliği Başvurusu",
-    "2026 - 2027 Acil Durumlar, Afet Riski ve İnsani Yardım Faaliyetleri KÇG Koordinatörlük Başvuru Formu"
+    "2026 - 2027 Acil Durumlar, Afet Riski ve İnsani Yardım Faaliyetleri KÇG Koordinatörlük Başvuru Formu",
+    "2026-2027 Bulaşıcı Olmayan Hastalıklar ve Sağlıklı Yaşam Biçimleri KÇG Koordinatörlük Başvurusu"
    ],
    "seviye": "guclu",
-   "tarih": "2026-12-09"
+   "tarih": "2026-12-10"
   },
-  "imza": "ac70a12101304e51",
+  "imza": "e9ff7f2541bb6057",
   "kisa": false,
   "yil": 2027,
-  "yil_sayisi": 11
+  "yil_sayisi": 10
  },
  "7a53492d-36e4-4247-8a08-7decfec1e3a3": {
   "imza": "da39a3ee5e6b4b0d",
@@ -162,9 +162,9 @@
     "2027 Mavi Vatan"
    ],
    "seviye": "guclu",
-   "tarih": "2026-12-07"
+   "tarih": "2026-12-10"
   },
-  "imza": "627540f271f2e4c4",
+  "imza": "60dd7643fdcf8ab4",
   "kisa": false,
   "yil": 2027,
   "yil_sayisi": 1
