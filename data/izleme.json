@@ -88,17 +88,17 @@
  "70558c81-1ee4-4c7c-941c-dd3e98e22081": {
   "bulgu": {
    "ornek": [
-    "[UZATMA] 2026-2027 SCORE PR KÇG Takım Üyeliği Başvurusu",
     "2026 - 2027 Acil Durumlar, Afet Riski ve İnsani Yardım Faaliyetleri KÇG Koordinatörlük Başvuru Formu",
-    "2026-2027 Bulaşıcı Olmayan Hastalıklar ve Sağlıklı Yaşam Biçimleri KÇG Koordinatörlük Başvurusu"
+    "2026-2027 Bulaşıcı Olmayan Hastalıklar ve Sağlıklı Yaşam Biçimleri KÇG Koordinatörlük Başvurusu",
+    "2026 - 2027 Acil Durumlar, Afet Riski ve İnsani Yardım Faaliyetleri KÇG Koordinatörlük Başvuru Formu."
    ],
    "seviye": "guclu",
-   "tarih": "2026-12-10"
+   "tarih": "2026-12-11"
   },
-  "imza": "e9ff7f2541bb6057",
+  "imza": "3c776649b1b6ea9b",
   "kisa": false,
   "yil": 2027,
-  "yil_sayisi": 10
+  "yil_sayisi": 9
  },
  "7a53492d-36e4-4247-8a08-7decfec1e3a3": {
   "imza": "da39a3ee5e6b4b0d",
@@ -207,7 +207,12 @@
   "yil_sayisi": 0
  },
  "e611b10a-ae0c-4087-9910-b9c5dd4bfc58": {
-  "imza": "e4d6b7ce0b62e574",
+  "bulgu": {
+   "ornek": [],
+   "seviye": "zayif",
+   "tarih": "2026-12-11"
+  },
+  "imza": "1859b23e7a1f9f4c",
   "kisa": false,
   "yil": 2027,
   "yil_sayisi": 0
