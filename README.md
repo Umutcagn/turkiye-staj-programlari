@@ -14,7 +14,7 @@ Türkiye'deki öğrenciler ve yeni mezunlar için staj, yarışma, hackathon, ge
 ---
 
 <!-- LISTE:BASLANGIC -->
-**37 program** · 6 açık · 0 yakında açılıyor · 23 beklenen · son veri güncellemesi: 2026-11-01
+**37 program** · 5 açık · 0 yakında açılıyor · 23 beklenen · son veri güncellemesi: 2026-11-01
 
 ## 🟢 Başvurusu açık
 
@@ -22,7 +22,6 @@ Türkiye'deki öğrenciler ve yeni mezunlar için staj, yarışma, hackathon, ge
 
 | Kurum | Program | Alan | Şehir | Başvuru | Staj/program dönemi | Şartlar | |
 |---|---|---|---|---|---|---|---|
-| **İŞKUR** | Ulusal Staj Programı<br><sub>Yaz stajı</sub> | Tüm bölümler | — | 26 Ekim – 14 Aralık 2026 | — | Sınıf: 2, 3, 4<br>Ort. ≥ 2.00 | [Başvur](https://ulusalstajprogrami.iskur.gov.tr) |
 | 🌍 **ETH Zürih** | Student Summer Research Fellowship (SSRF)<br><sub>Araştırma/Burs</sub> | Yazılım, Veri | Zürih | 1 Kasım – 16 Aralık 2026 | — | İng.: İleri | [Başvur](https://inf.ethz.ch/studies/summer-research-fellowship.html) |
 | 🌍 **OECD** | Internship Programme<br><sub>Yurt dışı</sub> | Finans-Ekonomi, Kamu-Uluslararası, Veri, Çevre-Enerji, Sosyal bilimler | Paris | Son gün: 31 Aralık 2026 | — | İng.: İleri | [Başvur](https://www.oecd.org/en/about/careers/internships.html) |
 | **Baykar** | 2027 Yaz Dönemi Staj<br><sub>Yaz stajı</sub> | Yazılım, Makine, Elektrik-Elektronik, Havacılık-Uzay | — | Son gün: 15 Ocak 2027 | — | Belirtilmemiş | [Başvur](https://kariyer.baykartech.com/tr/staj/) |
@@ -73,11 +72,12 @@ Belirli bir son tarihi olmayan, yıl boyu başvuru alan programlar.
 | 🌍 **Birleşmiş Milletler** | UN Internship Programme<br><sub>Yurt dışı</sub> | Kamu-Uluslararası, Hukuk, Sosyal bilimler, İletişim-Medya, Tüm bölümler | — | Sürekli açık | — | Sınıf: 4, Yeni mezun, YL<br>İng.: İleri | [Başvur](https://careers.un.org/home?language=en) |
 
 <details>
-<summary>🔒 Kapanmış (8)</summary>
+<summary>🔒 Kapanmış (9)</summary>
 
 | Kurum | Program | Alan | Şehir | Başvuru | Staj/program dönemi | Şartlar | |
 |---|---|---|---|---|---|---|---|
 | **TSKB** | Uzun Dönem Staj Programı<br><sub>Uzun dönem staj</sub> | Finans-Ekonomi | — | Sürekli açık | — | Belirtilmemiş | [Başvur](https://www.tskb.com.tr/tr/insan-kaynaklari) |
+| **İŞKUR** | Ulusal Staj Programı<br><sub>Yaz stajı</sub> | Tüm bölümler | — | 26 Ekim – 14 Aralık 2026 | — | Sınıf: 2, 3, 4<br>Ort. ≥ 2.00 | [Başvur](https://ulusalstajprogrami.iskur.gov.tr) |
 | 🌍 **EPFL** | Summer@EPFL Araştırma Bursu<br><sub>Araştırma/Burs</sub> | Yazılım, Elektrik-Elektronik, Veri | Lozan | Son gün: 29 Kasım 2026 | — | İng.: İleri | [Başvur](https://summer.epfl.ch/) |
 | 🌍 **EPFL** | Life Sciences Summer Research Program<br><sub>Araştırma/Burs</sub> | Sağlık, Fen bilimleri | Lozan | Son gün: 15 Kasım 2026 | 5 Temmuz – 27 Ağustos 2027 | İng.: İleri | [Başvur](https://www.epfl.ch/schools/sv/education/summer-research-program/) |
 | **NASA** | Space Apps Challenge 2026<br><sub>Hackathon</sub> | Tüm bölümler | — | Son gün: 14 Kasım 2026 | 14 Kasım – 15 Kasım 2026 | Belirtilmemiş | [Başvur](https://www.spaceappschallenge.org/) |
