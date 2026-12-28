@@ -725,14 +725,17 @@
     "sehir": [],
     "son_basvuru": null,
     "tarih_durumu": "duyurulmadi",
-    "sinif": [],
+    "sinif": [
+      3,
+      4
+    ],
     "not_esigi": null,
     "ingilizce": null,
     "url": "https://kariyer.tusas.com/sky",
     "aktif": true,
     "eklenme": "2026-10-21",
-    "guncelleme": "2026-10-21",
-    "notlar": "TUSAŞ'a göre başvurular Mart 2027; staj Temmuz–Eylül arasında iki dönem, 20 iş günü"
+    "guncelleme": "2026-12-28",
+    "notlar": "Resmi sayfada başvuru dönemi Mart 2027, sayfa 'açılınca haber ver' diyor (henüz açılmadı). Haziran–Eylül arasında 20 iş günü, mühendislik 3. ve 4. sınıf"
   },
   {
     "id": "86ff0c4c-3bb1-47c2-b7e8-9f29127936ba",
@@ -749,14 +752,17 @@
     "sehir": [],
     "son_basvuru": null,
     "tarih_durumu": "duyurulmadi",
-    "sinif": [],
+    "sinif": [
+      3,
+      4
+    ],
     "not_esigi": null,
     "ingilizce": null,
     "url": "https://kariyer.tusas.com/sky",
     "aktif": true,
     "eklenme": "2026-10-21",
-    "guncelleme": "2026-10-21",
-    "notlar": "TUSAŞ'a göre Eylül 2027"
+    "guncelleme": "2026-12-28",
+    "notlar": "Resmi sayfada başvuru dönemi Eylül 2027, henüz açılmadı. Uzun dönem staj, mühendislik 3. ve 4. sınıf"
   },
   {
     "id": "4c4d5dca-4a50-47f5-a817-a58503e36cfd",
@@ -912,5 +918,29 @@
     "guncelleme": "2026-11-01",
     "basvuru_acilis": "2026-01-02",
     "notlar": "Ayrı başvuru yok: Ziraat stajları Ulusal Staj Programı (İŞKUR) üzerinden veriliyor, o kayda bak"
+  },
+  {
+    "id": "f9b81280-ba55-4e1b-9db5-a64644460642",
+    "sirket": "Turkcell",
+    "program": "Yarının Teknoloji Liderleri 2027",
+    "tur": "yarisma",
+    "alan": [
+      "tum-bolumler"
+    ],
+    "bolge": "TR",
+    "sehir": [],
+    "son_basvuru": "2027-01-15",
+    "tarih_durumu": "kesin",
+    "sinif": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "url": "https://www.turkcell.com.tr/yarininteknolojiliderleri",
+    "aktif": true,
+    "eklenme": "2026-12-28",
+    "guncelleme": "2026-12-28",
+    "notlar": "Ücretsiz; Türkiye veya KKTC vatandaşı, üniversitede örgün eğitim gören 18 yaş üstü lisans öğrencileri. Proje en geç 15 Ocak 2027 23:59'a kadar yüklenir, Türkçe"
   }
 ]
