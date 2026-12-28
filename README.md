@@ -14,7 +14,7 @@ Türkiye'deki öğrenciler ve yeni mezunlar için staj, yarışma, hackathon, ge
 ---
 
 <!-- LISTE:BASLANGIC -->
-**38 program** · 5 açık · 0 yakında açılıyor · 23 beklenen · son veri güncellemesi: 2026-12-28
+**39 program** · 6 açık · 0 yakında açılıyor · 23 beklenen · son veri güncellemesi: 2026-12-28
 
 ## 🟢 Başvurusu açık
 
@@ -25,6 +25,7 @@ Türkiye'deki öğrenciler ve yeni mezunlar için staj, yarışma, hackathon, ge
 | 🌍 **OECD** | Internship Programme<br><sub>Yurt dışı</sub> | Finans-Ekonomi, Kamu-Uluslararası, Veri, Çevre-Enerji, Sosyal bilimler | Paris | Son gün: 31 Aralık 2026 | — | İng.: İleri | [Başvur](https://www.oecd.org/en/about/careers/internships.html) |
 | **Baykar** | 2027 Yaz Dönemi Staj<br><sub>Yaz stajı</sub> | Yazılım, Makine, Elektrik-Elektronik, Havacılık-Uzay | — | Son gün: 15 Ocak 2027 | — | Belirtilmemiş | [Başvur](https://kariyer.baykartech.com/tr/staj/) |
 | **Fergani Space** | 2027 Yaz Dönemi Staj<br><sub>Yaz stajı</sub> | Havacılık-Uzay, Yazılım, Makine, Elektrik-Elektronik | — | Son gün: 15 Ocak 2027 | — | Belirtilmemiş | [Başvur](https://kariyer.ferganispace.com/tr/staj/) |
+| **Turkcell** | Yarının Teknoloji Liderleri 2027<br><sub>Yarışma</sub> | Tüm bölümler | — | Son gün: 15 Ocak 2027 | — | Sınıf: 1, 2, 3, 4 | [Başvur](https://www.turkcell.com.tr/yarininteknolojiliderleri) |
 
 ## 📣 Yakında açılıyor
 

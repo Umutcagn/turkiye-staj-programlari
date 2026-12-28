@@ -918,5 +918,29 @@
     "guncelleme": "2026-11-01",
     "basvuru_acilis": "2026-01-02",
     "notlar": "Ayrı başvuru yok: Ziraat stajları Ulusal Staj Programı (İŞKUR) üzerinden veriliyor, o kayda bak"
+  },
+  {
+    "id": "f9b81280-ba55-4e1b-9db5-a64644460642",
+    "sirket": "Turkcell",
+    "program": "Yarının Teknoloji Liderleri 2027",
+    "tur": "yarisma",
+    "alan": [
+      "tum-bolumler"
+    ],
+    "bolge": "TR",
+    "sehir": [],
+    "son_basvuru": "2027-01-15",
+    "tarih_durumu": "kesin",
+    "sinif": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "url": "https://www.turkcell.com.tr/yarininteknolojiliderleri",
+    "aktif": true,
+    "eklenme": "2026-12-28",
+    "guncelleme": "2026-12-28",
+    "notlar": "Ücretsiz; Türkiye veya KKTC vatandaşı, üniversitede örgün eğitim gören 18 yaş üstü lisans öğrencileri. Proje en geç 15 Ocak 2027 23:59'a kadar yüklenir, Türkçe"
   }
 ]
