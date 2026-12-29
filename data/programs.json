@@ -656,7 +656,7 @@
     "son_basvuru": null,
     "aktif": true,
     "eklenme": "2026-11-01",
-    "guncelleme": "2026-11-01",
+    "guncelleme": "2026-12-29",
     "sirket": "TEKNOFEST",
     "program": "2027 Teknoloji Yarışmaları",
     "tur": "yarisma",
@@ -666,7 +666,7 @@
     "bolge": "TR",
     "tarih_durumu": "duyurulmadi",
     "url": "https://www.teknofest.org/tr/yarismalar/",
-    "notlar": "Onlarca kategori, takım halinde. 2026'da başvurular 15 Ocak'ta açıldı, Şubat'ta kapandı (son gün uzatıldı)"
+    "notlar": "Onlarca kategori, takım halinde. 2026'da başvurular 15 Ocak'ta açıldı, Şubat'ta kapandı (son gün uzatıldı). Resmi yarışma sayfasında Mavi Vatan (deniz araçları) yarışmaları 'Başvuru Aşaması' görünüyor; kesin son tarih resmi sayfada yazmıyor (haberlerde 10 Ocak 2027 geçiyor)."
   },
   {
     "id": "cf19d1c3-c687-455e-9089-9cfb6f2a9ae1",
@@ -912,5 +912,51 @@
     "guncelleme": "2026-11-01",
     "basvuru_acilis": "2026-01-02",
     "notlar": "Ayrı başvuru yok: Ziraat stajları Ulusal Staj Programı (İŞKUR) üzerinden veriliyor, o kayda bak"
+  },
+  {
+    "id": "a5667a60-5a8f-43db-8337-2d6e84880cdc",
+    "sehir": [],
+    "sinif": [],
+    "not_esigi": null,
+    "ingilizce": null,
+    "aktif": true,
+    "eklenme": "2026-12-29",
+    "guncelleme": "2026-12-29",
+    "sirket": "Turkcell",
+    "program": "Yarının Teknoloji Liderleri 2027",
+    "tur": "yarisma",
+    "alan": [
+      "tum-bolumler"
+    ],
+    "bolge": "TR",
+    "son_basvuru": "2027-01-15",
+    "tarih_durumu": "kesin",
+    "donem_baslangic": null,
+    "donem_bitis": null,
+    "url": "https://www.turkcell.com.tr/yarininteknolojiliderleri",
+    "notlar": "Türkiye ve KKTC'de örgün lisans öğrencileri; bireysel ya da en fazla 3 kişilik takım; 18 yaş ve üzeri. Başvuru 8 Ekim 2026'da başladı, değerlendirme/final Mayıs 2027."
+  },
+  {
+    "id": "15455055-6db6-4e7b-a3b8-a3899bd27507",
+    "sehir": [],
+    "sinif": [],
+    "not_esigi": null,
+    "ingilizce": null,
+    "aktif": true,
+    "eklenme": "2026-12-29",
+    "guncelleme": "2026-12-29",
+    "sirket": "Microsoft",
+    "program": "Imagine Cup 2027",
+    "tur": "yarisma",
+    "alan": [
+      "tum-bolumler"
+    ],
+    "bolge": "yurt-disi",
+    "son_basvuru": "2027-02-28",
+    "tarih_durumu": "kesin",
+    "donem_baslangic": null,
+    "donem_bitis": null,
+    "url": "https://imaginecup.microsoft.com",
+    "notlar": "Öğrenci girişimi kategorisi; başvuru Award Force üzerinden. Yaş ve takım şartları resmi sayfada yazmıyor, SSS'den kontrol edin."
   }
 ]
