@@ -912,5 +912,49 @@
     "guncelleme": "2026-11-01",
     "basvuru_acilis": "2026-01-02",
     "notlar": "Ayrı başvuru yok: Ziraat stajları Ulusal Staj Programı (İŞKUR) üzerinden veriliyor, o kayda bak"
+  },
+  {
+    "id": "e8c82f7c-09cb-465f-a82a-db1f406529f1",
+    "sirket": "Apple",
+    "program": "Swift Student Challenge 2027",
+    "tur": "yarisma",
+    "alan": [
+      "yazilim"
+    ],
+    "son_basvuru": "2027-02-28",
+    "basvuru_acilis": "2027-02-08",
+    "url": "https://developer.apple.com/swift-student-challenge/",
+    "notlar": "Online. Kayıtlı/yeni mezun (90 gün) öğrenci ya da STEM müfredatı öğrencisi, tam zamanlı geliştirici olmayan; 13 yaş ve üzeri (Türkiye için). Kazananlara 1 yıllık Apple Developer Program üyeliği.",
+    "bolge": "yurt-disi",
+    "sehir": [],
+    "sinif": [],
+    "not_esigi": null,
+    "ingilizce": null,
+    "aktif": true,
+    "eklenme": "2026-12-30",
+    "guncelleme": "2026-12-30",
+    "tarih_durumu": "kesin"
+  },
+  {
+    "id": "af201534-f366-4555-a3bd-22ab57a25f71",
+    "sirket": "Google",
+    "program": "Google Summer of Code 2027",
+    "tur": "uzun-donem",
+    "alan": [
+      "yazilim"
+    ],
+    "son_basvuru": "2027-03-30",
+    "basvuru_acilis": "2027-03-15",
+    "url": "https://developers.google.com/open-source/gsoc/timeline",
+    "notlar": "Uzaktan, açık kaynak. Katılımcı başvurusu 15–30 Mart 2027 (18:00 UTC). 18 yaş ve üzeri, öğrenci ya da açık kaynakta yeni olanlar; başarılı katılımcılara burs ödenir.",
+    "bolge": "yurt-disi",
+    "sehir": [],
+    "sinif": [],
+    "not_esigi": null,
+    "ingilizce": null,
+    "aktif": true,
+    "eklenme": "2026-12-30",
+    "guncelleme": "2026-12-30",
+    "tarih_durumu": "kesin"
   }
 ]
