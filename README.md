@@ -14,7 +14,7 @@ Türkiye'deki öğrenciler ve yeni mezunlar için staj, yarışma, hackathon, ge
 ---
 
 <!-- LISTE:BASLANGIC -->
-**38 program** · 12 açık · 0 yakında açılıyor · 23 beklenen · son veri güncellemesi: 2026-11-05
+**40 program** · 5 açık · 2 yakında açılıyor · 23 beklenen · son veri güncellemesi: 2026-12-31
 
 ## 🟢 Başvurusu açık
 
@@ -22,13 +22,6 @@ Türkiye'deki öğrenciler ve yeni mezunlar için staj, yarışma, hackathon, ge
 
 | Kurum | Program | Alan | Şehir | Başvuru | Staj/program dönemi | Şartlar | |
 |---|---|---|---|---|---|---|---|
-| **Türk Eğitim Vakfı** | Üstün Başarı Sanat Bursu<br><sub>Araştırma/Burs</sub> | Sanat-Kültür | — | 19 Ekim – 5 Kasım 2026 | — | Sınıf: 2, 3, 4<br>Ort. ≥ 3.00 | [Başvur](https://www.tev.org.tr/tr/burslar) |
-| **TÜBİTAK** | 2209-A Üniversite Öğrencileri Araştırma Projeleri<br><sub>Araştırma/Burs</sub> | Tüm bölümler | — | 7 Ekim – 11 Kasım 2026 | — | Belirtilmemiş | [Başvur](https://www.tubitak.gov.tr/tr/burslar/lisans/burs-programlari/2209-a/icerik-basvuru-tarihleri) |
-| **NASA** | Space Apps Challenge 2026<br><sub>Hackathon</sub> | Tüm bölümler | — | Son gün: 14 Kasım 2026 | 14 Kasım – 15 Kasım 2026 | Belirtilmemiş | [Başvur](https://www.spaceappschallenge.org/) |
-| 🌍 **EPFL** | Life Sciences Summer Research Program<br><sub>Araştırma/Burs</sub> | Sağlık, Fen bilimleri | Lozan | Son gün: 15 Kasım 2026 | 5 Temmuz – 27 Ağustos 2027 | İng.: İleri | [Başvur](https://www.epfl.ch/schools/sv/education/summer-research-program/) |
-| 🌍 **EPFL** | Summer@EPFL Araştırma Bursu<br><sub>Araştırma/Burs</sub> | Yazılım, Elektrik-Elektronik, Veri | Lozan | Son gün: 29 Kasım 2026 | — | İng.: İleri | [Başvur](https://summer.epfl.ch/) |
-| **İŞKUR** | Ulusal Staj Programı<br><sub>Yaz stajı</sub> | Tüm bölümler | — | 26 Ekim – 14 Aralık 2026 | — | Sınıf: 2, 3, 4<br>Ort. ≥ 2.00 | [Başvur](https://ulusalstajprogrami.iskur.gov.tr) |
-| 🌍 **ETH Zürih** | Student Summer Research Fellowship (SSRF)<br><sub>Araştırma/Burs</sub> | Yazılım, Veri | Zürih | 1 Kasım – 16 Aralık 2026 | — | İng.: İleri | [Başvur](https://inf.ethz.ch/studies/summer-research-fellowship.html) |
 | 🌍 **OECD** | Internship Programme<br><sub>Yurt dışı</sub> | Finans-Ekonomi, Kamu-Uluslararası, Veri, Çevre-Enerji, Sosyal bilimler | Paris | Son gün: 31 Aralık 2026 | — | İng.: İleri | [Başvur](https://www.oecd.org/en/about/careers/internships.html) |
 | **Baykar** | 2027 Yaz Dönemi Staj<br><sub>Yaz stajı</sub> | Yazılım, Makine, Elektrik-Elektronik, Havacılık-Uzay | — | Son gün: 15 Ocak 2027 | — | Belirtilmemiş | [Başvur](https://kariyer.baykartech.com/tr/staj/) |
 | **Fergani Space** | 2027 Yaz Dönemi Staj<br><sub>Yaz stajı</sub> | Havacılık-Uzay, Yazılım, Makine, Elektrik-Elektronik | — | Son gün: 15 Ocak 2027 | — | Belirtilmemiş | [Başvur](https://kariyer.ferganispace.com/tr/staj/) |
@@ -37,7 +30,10 @@ Türkiye'deki öğrenciler ve yeni mezunlar için staj, yarışma, hackathon, ge
 
 Tarihi açıklandı, başvuru henüz başlamadı. En önce açılan üstte.
 
-_Şu an kayıt yok._
+| Kurum | Program | Alan | Şehir | Başvuru | Staj/program dönemi | Şartlar | |
+|---|---|---|---|---|---|---|---|
+| **Apple** | Swift Student Challenge 2027<br><sub>Yarışma</sub> | Yazılım, Tasarım | — | 8 Şubat – 28 Şubat 2027 | — | Belirtilmemiş | [Başvur](https://developer.apple.com/swift-student-challenge/) |
+| 🌍 **Google** | Google Summer of Code 2027 (katılımcı başvurusu)<br><sub>Araştırma/Burs</sub> | Yazılım | — | 15 Mart – 30 Mart 2027 | — | Belirtilmemiş | [Başvur](https://developers.google.com/open-source/gsoc/timeline) |
 
 ## 🕒 Beklenen
 
@@ -64,7 +60,7 @@ Bu dönem için henüz duyurulmamış. Tarih varsa geçen yılın takviminden; y
 | **Logo Yazılım** | LOG-in Summer Staj Programı<br><sub>Yaz stajı</sub> | Yazılım | — | _Henüz duyurulmadı_ | — | Sınıf: 4 | [Başvur](https://www.youthall.com/tr/yetenek-programlari/logo-yazilim-log-in-summer-staj-programi) |
 | **TEKNOFEST** | 2027 Teknoloji Yarışmaları<br><sub>Yarışma</sub> | Tüm bölümler | — | _Henüz duyurulmadı_<br><sub>Onlarca kategori, takım halinde. 2026'da başvurular 15 Ocak'ta açıldı, Şubat'ta kapandı (son gün uzatıldı)</sub> | — | Belirtilmemiş | [Başvur](https://www.teknofest.org/tr/yarismalar/) |
 | 🌍 **TurkMSIC** | IFMSA Mesleki ve Araştırma Değişimi<br><sub>Yurt dışı</sub> | Sağlık | — | _Henüz duyurulmadı_<br><sub>Tıp öğrencileri için 4 haftalık klinik/araştırma değişimi; başvuru fakültedeki yerel komiteden</sub> | — | Belirtilmemiş | [Başvur](https://www.turkmsic.org) |
-| **TUSAŞ** | SKY Discover Yaz Stajı<br><sub>Yaz stajı</sub> | Yazılım, Makine, Elektrik-Elektronik, Havacılık-Uzay | — | _Henüz duyurulmadı_<br><sub>TUSAŞ'a göre başvurular Mart 2027; staj Temmuz–Eylül arasında iki dönem, 20 iş günü</sub> | — | Belirtilmemiş | [Başvur](https://kariyer.tusas.com/sky) |
+| **TUSAŞ** | SKY Discover Yaz Stajı<br><sub>Yaz stajı</sub> | Yazılım, Makine, Elektrik-Elektronik, Havacılık-Uzay | — | _Henüz duyurulmadı_<br><sub>TUSAŞ'a göre başvurular Mart 2027; staj Temmuz–Eylül arasında iki dönem, 20 iş günü; resmi sayfada 2027 başvuru dönemi: Mart 2027 (gün yok)</sub> | — | Belirtilmemiş | [Başvur](https://kariyer.tusas.com/sky) |
 | **TUSAŞ** | SKY Experience Aday Mühendislik Programı<br><sub>Yeni mezun</sub> | Yazılım, Makine, Elektrik-Elektronik, Havacılık-Uzay | — | _Henüz duyurulmadı_<br><sub>TUSAŞ'a göre Eylül 2027</sub> | — | Belirtilmemiş | [Başvur](https://kariyer.tusas.com/sky) |
 | **Türk Eximbank** | ExIT Uzun Dönem Staj<br><sub>Uzun dönem staj</sub> | Finans-Ekonomi | — | _Henüz duyurulmadı_<br><sub>TBB'ye göre Eylül–Ekim</sub> | — | Belirtilmemiş | [Başvur](https://kariyer.eximbank.gov.tr) |
 | 🌍 **Türkiye Ulusal Ajansı** | Erasmus+ Staj Hareketliliği<br><sub>Erasmus+</sub> | Tüm bölümler | — | _Henüz duyurulmadı_<br><sub>Tarihleri her üniversite kendisi ilan eder; Erasmus ofisine sor</sub> | — | Belirtilmemiş | [Başvur](https://www.ua.gov.tr) |
@@ -79,11 +75,18 @@ Belirli bir son tarihi olmayan, yıl boyu başvuru alan programlar.
 | 🌍 **Birleşmiş Milletler** | UN Internship Programme<br><sub>Yurt dışı</sub> | Kamu-Uluslararası, Hukuk, Sosyal bilimler, İletişim-Medya, Tüm bölümler | — | Sürekli açık | — | Sınıf: 4, Yeni mezun, YL<br>İng.: İleri | [Başvur](https://careers.un.org/home?language=en) |
 
 <details>
-<summary>🔒 Kapanmış (3)</summary>
+<summary>🔒 Kapanmış (10)</summary>
 
 | Kurum | Program | Alan | Şehir | Başvuru | Staj/program dönemi | Şartlar | |
 |---|---|---|---|---|---|---|---|
 | **TSKB** | Uzun Dönem Staj Programı<br><sub>Uzun dönem staj</sub> | Finans-Ekonomi | — | Sürekli açık | — | Belirtilmemiş | [Başvur](https://www.tskb.com.tr/tr/insan-kaynaklari) |
+| 🌍 **ETH Zürih** | Student Summer Research Fellowship (SSRF)<br><sub>Araştırma/Burs</sub> | Yazılım, Veri | Zürih | 1 Kasım – 16 Aralık 2026 | — | İng.: İleri | [Başvur](https://inf.ethz.ch/studies/summer-research-fellowship.html) |
+| **İŞKUR** | Ulusal Staj Programı<br><sub>Yaz stajı</sub> | Tüm bölümler | — | 26 Ekim – 14 Aralık 2026 | — | Sınıf: 2, 3, 4<br>Ort. ≥ 2.00 | [Başvur](https://ulusalstajprogrami.iskur.gov.tr) |
+| 🌍 **EPFL** | Summer@EPFL Araştırma Bursu<br><sub>Araştırma/Burs</sub> | Yazılım, Elektrik-Elektronik, Veri | Lozan | Son gün: 29 Kasım 2026 | — | İng.: İleri | [Başvur](https://summer.epfl.ch/) |
+| 🌍 **EPFL** | Life Sciences Summer Research Program<br><sub>Araştırma/Burs</sub> | Sağlık, Fen bilimleri | Lozan | Son gün: 15 Kasım 2026 | 5 Temmuz – 27 Ağustos 2027 | İng.: İleri | [Başvur](https://www.epfl.ch/schools/sv/education/summer-research-program/) |
+| **NASA** | Space Apps Challenge 2026<br><sub>Hackathon</sub> | Tüm bölümler | — | Son gün: 14 Kasım 2026 | 14 Kasım – 15 Kasım 2026 | Belirtilmemiş | [Başvur](https://www.spaceappschallenge.org/) |
+| **TÜBİTAK** | 2209-A Üniversite Öğrencileri Araştırma Projeleri<br><sub>Araştırma/Burs</sub> | Tüm bölümler | — | 7 Ekim – 11 Kasım 2026 | — | Belirtilmemiş | [Başvur](https://www.tubitak.gov.tr/tr/burslar/lisans/burs-programlari/2209-a/icerik-basvuru-tarihleri) |
+| **Türk Eğitim Vakfı** | Üstün Başarı Sanat Bursu<br><sub>Araştırma/Burs</sub> | Sanat-Kültür | — | 19 Ekim – 5 Kasım 2026 | — | Sınıf: 2, 3, 4<br>Ort. ≥ 3.00 | [Başvur](https://www.tev.org.tr/tr/burslar) |
 | 🌍 **Avrupa Parlamentosu** | Robert Schuman Stajı (Mart–Temmuz 2027)<br><sub>Yurt dışı</sub> | Kamu-Uluslararası, Hukuk, İletişim-Medya, Sosyal bilimler, Tüm bölümler | Brüksel, Lüksemburg, Strazburg | 1 Ekim – 31 Ekim 2026 | 1 Mart – 31 Temmuz 2027 | Sınıf: Yeni mezun<br>İng.: İleri | [Başvur](https://www.europarl.europa.eu/at-your-service/en/work-with-us/traineeships) |
 | **Ziraat Bankası** | Staj Programı (Kariyer Kapısı)<br><sub>Yaz stajı</sub> | Finans-Ekonomi | — | _Geçen yıl: 2 Ocak – 31 Mart 2026_ | — | Belirtilmemiş | [Başvur](https://www.ziraatbank.com.tr/tr/bankamiz/insan-kaynaklari/duyurular) |
 
