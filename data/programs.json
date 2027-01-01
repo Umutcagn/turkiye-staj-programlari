@@ -656,7 +656,7 @@
     "son_basvuru": null,
     "aktif": true,
     "eklenme": "2026-11-01",
-    "guncelleme": "2026-11-01",
+    "guncelleme": "2027-01-01",
     "sirket": "TEKNOFEST",
     "program": "2027 Teknoloji Yarışmaları",
     "tur": "yarisma",
@@ -666,7 +666,7 @@
     "bolge": "TR",
     "tarih_durumu": "duyurulmadi",
     "url": "https://www.teknofest.org/tr/yarismalar/",
-    "notlar": "Onlarca kategori, takım halinde. 2026'da başvurular 15 Ocak'ta açıldı, Şubat'ta kapandı (son gün uzatıldı)"
+    "notlar": "Onlarca kategori, takım halinde. 2026'da başvurular 15 Ocak'ta açıldı, Şubat'ta kapandı (son gün uzatıldı); Resmi sitede 2027 Mavi Vatan yarışmaları (İnsansız Deniz Aracı, Su Altı Sistemleri, Su Altı Roket) 'Başvuru Aşaması'nda; son tarih yalnızca haberlerde (10 Ocak 2027), resmi sayfada doğrulanamadı"
   },
   {
     "id": "cf19d1c3-c687-455e-9089-9cfb6f2a9ae1",
@@ -912,5 +912,54 @@
     "guncelleme": "2026-11-01",
     "basvuru_acilis": "2026-01-02",
     "notlar": "Ayrı başvuru yok: Ziraat stajları Ulusal Staj Programı (İŞKUR) üzerinden veriliyor, o kayda bak"
+  },
+  {
+    "id": "91f9368a-a8e7-43b8-83b8-bc94ffc6320e",
+    "sirket": "Commencis",
+    "program": "Future Commencer Yaz Stajı 2027",
+    "tur": "yaz-staji",
+    "alan": [
+      "yazilim"
+    ],
+    "bolge": "TR",
+    "sehir": [
+      "İstanbul"
+    ],
+    "son_basvuru": "2027-04-02",
+    "tarih_durumu": "kesin",
+    "sinif": [
+      3,
+      4
+    ],
+    "not_esigi": null,
+    "ingilizce": null,
+    "url": "https://www.commencis.com/future-commencer-internship-program/",
+    "aktif": true,
+    "eklenme": "2027-01-01",
+    "guncelleme": "2027-01-01",
+    "notlar": "6 hafta, 19 Temmuz–27 Ağustos 2027; Engineering, Product, AI, QA, Cloud, Design takımları; hibrit, ücretli. Kodlama sorusu tarihi sayfada tutarsız (10 Nisan 2027 / FAQ'da 2026)",
+    "donem_baslangic": "2027-07-19",
+    "donem_bitis": "2027-08-27"
+  },
+  {
+    "id": "be8c2ba5-e398-4ce6-b7a1-11ce3e7a836a",
+    "sirket": "Turkcell",
+    "program": "Yarının Teknoloji Liderleri (proje yarışması)",
+    "tur": "yarisma",
+    "alan": [
+      "tum-bolumler"
+    ],
+    "bolge": "TR",
+    "sehir": [],
+    "son_basvuru": "2027-01-15",
+    "tarih_durumu": "kesin",
+    "sinif": [],
+    "not_esigi": null,
+    "ingilizce": null,
+    "url": "https://www.turkcell.com.tr/yarininteknolojiliderleri",
+    "aktif": true,
+    "eklenme": "2027-01-01",
+    "guncelleme": "2027-01-01",
+    "notlar": "Türkiye/KKTC'de örgün lisans öğrencileri, bireysel ya da en çok 3 kişilik takım; bölüm kısıtı yok; toplam 3,5 milyon TL ödül. Son gün 15 Ocak 2027 23:59"
   }
 ]
