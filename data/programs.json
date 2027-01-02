@@ -912,5 +912,27 @@
     "guncelleme": "2026-11-01",
     "basvuru_acilis": "2026-01-02",
     "notlar": "Ayrı başvuru yok: Ziraat stajları Ulusal Staj Programı (İŞKUR) üzerinden veriliyor, o kayda bak"
+  },
+  {
+    "id": "4baaf383-70f8-47ce-b765-a071a7d6ce62",
+    "sehir": [],
+    "sinif": [],
+    "not_esigi": null,
+    "ingilizce": null,
+    "son_basvuru": "2027-01-15",
+    "aktif": true,
+    "eklenme": "2027-01-02",
+    "guncelleme": "2027-01-02",
+    "sirket": "Turkcell",
+    "program": "Yarının Teknoloji Liderleri 2027",
+    "tur": "yarisma",
+    "alan": [
+      "tum-bolumler"
+    ],
+    "bolge": "TR",
+    "tarih_durumu": "kesin",
+    "url": "https://www.turkcell.com.tr/yarininteknolojiliderleri",
+    "basvuru_acilis": "2026-10-08",
+    "notlar": "Türkiye ve KKTC'de örgün lisans öğrencileri, bireysel ya da en fazla 3 kişilik takım. Toplam ödül 3.500.000 TL. Son teslim 15 Ocak 2027 23:59; final 3-7 Mayıs 2027"
   }
 ]
